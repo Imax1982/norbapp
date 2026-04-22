@@ -2,7 +2,7 @@
 
 Ultimo aggiornamento: 23 Aprile 2026
 
-NorbApp ("noi", "nostro") rispetta la tua privacy. Questa informativa spiega come gestiamo le informazioni all'interno dell'applicazione.
+NorbApp, rispetta la tua privacy. Questa informativa spiega come gestiamo le informazioni all'interno dell'applicazione.
 
 ## 1. Raccolta dei dati
 L'applicazione NorbApp **non raccoglie, non memorizza e non trasmette dati personali** o identificativi dell'utente a fini commerciali o di profilazione.
@@ -17,4 +17,4 @@ L'applicazione richiede l'accesso alla fotocamera del dispositivo esclusivamente
 Tutte le immagini scattate tramite l'app e inviate al server vengono trasmesse tramite protocolli sicuri per garantirne l'integrità e la riservatezza.
 
 ## 4. Contatti
-Per domande relative a questa privacy policy, puoi contattare lo sviluppatore all'indirizzo: [INSERISCI LA TUA EMAIL QUI]
+Per domande relative a questa privacy policy, puoi contattare lo sviluppatore all'indirizzo: [imax1982@gmail.com]
